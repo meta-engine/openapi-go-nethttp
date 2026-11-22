@@ -1,6 +1,10 @@
 # Changelog
 
-See the [npm releases page](https://www.npmjs.com/package/@metaengine/openapi-go-nethttp?activeTab=versions) for detailed version history and changes.
+See the [GitHub releases](https://github.com/meta-engine/metaengine-openapi-go-nethttp/releases) for the native release history.
+
+## 1.1.0
+
+- Generate Go net/http clients for HTTP QUERY operations in OpenAPI 3.2 specifications, including JSON request bodies.
 
 ## 0.0.2
 
@@ -17,4 +21,4 @@ See the [npm releases page](https://www.npmjs.com/package/@metaengine/openapi-go
 - `--context`, `--pointers`, `--documentation` flags
 - Pure standard library output, no framework dependencies
 
-For the complete changelog and all previous versions, visit the npm package page.
+For earlier npm versions, see the [npm release history](https://www.npmjs.com/package/@metaengine/openapi-go-nethttp?activeTab=versions).
