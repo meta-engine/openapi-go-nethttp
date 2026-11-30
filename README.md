@@ -1,5 +1,7 @@
 # MetaEngine OpenAPI Go net/http
 
+For the installable generator, see the [canonical Go module](https://pkg.go.dev/github.com/meta-engine/metaengine-openapi-go-nethttp) and the [MetaEngine OpenAPI Go net/http package guide](https://www.metaengine.eu/packages/openapi-go-nethttp).
+
 [![GitHub release](https://img.shields.io/github/v/release/meta-engine/metaengine-openapi-go-nethttp)](https://github.com/meta-engine/metaengine-openapi-go-nethttp/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
